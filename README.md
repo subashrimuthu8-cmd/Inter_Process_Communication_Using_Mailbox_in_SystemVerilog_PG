@@ -1,5 +1,7 @@
 ## Inter_Process_Communication_Using_Mailbox_in_SystemVerilog_PG
-EXPERIMENT 8– MAILBOX–BASED PACKET TRANSFER USING SYSTEMVERILOG
+## REG NO : 212226370006
+## NAME : SUBASHRI M
+## EXPERIMENT 8– MAILBOX–BASED PACKET TRANSFER USING SYSTEMVERILOG
 
 ## Aim
 To design and verify a SystemVerilog testbench that uses mailbox to transfer randomized packet objects from a Generator to a Driver, demonstrating synchronised communication in verification environments.
@@ -97,6 +99,8 @@ endmodule
 ```
 
 ## OUTPUT
+<img width="1098" height="618" alt="image" src="https://github.com/user-attachments/assets/eeafb4d0-663c-479c-9c29-665a16918f8b" />
+
 
 ## RESULT
 The packet objects were successfully randomized.
